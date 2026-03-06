@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Уралбизнес — ремонт и строительные работы</title>
+    <meta
+      name="description"
+      content="«Уралбизнес» — ремонт квартир, офисов и коммерческих помещений под ключ в Перми и Пермском крае."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo">
+          <span class="logo__mark"></span>
+          <span class="logo__text">Уралбизнес</span>
+        </div>
+        <nav class="nav">
+          <a href="#services" class="nav__link">Услуги</a>
+          <a href="#projects" class="nav__link">Проекты</a>
+          <a href="#approach" class="nav__link">Подход</a>
+          <a href="#contacts" class="nav__link nav__link--primary">Связаться</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__canvas-wrapper">
+          <canvas id="hero-scene"></canvas>
+        </div>
+        <div class="container hero__content">
+          <div class="hero__text">
+            <p class="hero__eyebrow">Ремонт и отделка под ключ</p>
+            <h1 class="hero__title">
+              Ремонт квартир, офисов<br />
+              и коммерции в Перми
+            </h1>
+            <p class="hero__subtitle">
+              «Уралбизнес» берёт на себя ремонт и отделочные работы любой
+              сложности — от косметики до полного переустройства пространства.
+              Аккуратные бригады, понятная смета и реальные сроки.
+            </p>
+            <div class="hero__actions">
+              <a href="#contacts" class="btn btn--primary">
+                Обсудить проект
+              </a>
+              <a href="#projects" class="btn btn--ghost">
+                Посмотреть объекты
+              </a>
+            </div>
+            <div class="hero__meta">
+              <div class="hero__meta-item">
+                <span class="hero__meta-value">10+</span>
+                <span class="hero__meta-label">лет в ремонте</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-value">1&nbsp;200+</span>
+                <span class="hero__meta-label">завершённых объектов</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-value">5</span>
+                <span class="hero__meta-label">постоянных бригад</span>
+              </div>
+            </div>
+
+            <div class="hero__tiles">
+              <div class="hero-tile hero-tile--one">
+                <span class="hero-tile__label">Квартиры</span>
+                <p class="hero-tile__text">Чистовая и дизайнерская отделка</p>
+              </div>
+              <div class="hero-tile hero-tile--two">
+                <span class="hero-tile__label">Офисы</span>
+                <p class="hero-tile__text">Открытые пространства и кабинеты</p>
+              </div>
+              <div class="hero-tile hero-tile--three">
+                <span class="hero-tile__label">Коммерция</span>
+                <p class="hero-tile__text">Кафе, магазины, шоурумы</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="section section--light animatable" data-animate="fade-up">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Чем занимается «Уралбизнес»</h2>
+            <p class="section__subtitle">
+              Ремонт и отделка для частных и коммерческих клиентов с понятным
+              результатом «до» и «после».
+            </p>
+          </div>
+          <div class="grid grid--services">
+            <article class="card">
+              <h3 class="card__title">Ремонт квартир и коттеджей</h3>
+              <p class="card__text">
+                Косметический и капитальный ремонт, выравнивание полов и стен,
+                санузлы, плитка, двери, встроенные ниши и свет.
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Офисы и коммерческие помещения</h3>
+              <p class="card__text">
+                Подготовка помещения под аренду или запуск бизнеса: офисы,
+                магазины, кафе, медицинские кабинеты.
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Отделка под ключ</h3>
+              <p class="card__text">
+                Ведём объект от черновых работ до финального декора: материалы,
+                комплектующие и монтаж берём на себя.
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Инженерные и сопутствующие работы</h3>
+              <p class="card__text">
+                Электрика, сантехника, тёплые полы, шумоизоляция, согласование
+                перепланировок и мелкие строительные работы.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section animatable" data-animate="fade-up">
+        <div class="container">
+          <div class="section__header section__header--inline">
+            <div>
+              <h2 class="section__title">Ключевые объекты</h2>
+              <p class="section__subtitle">
+                Несколько интерьеров, в которых мы вели ремонт от черновых работ
+                до финальной сдачи.
+              </p>
+            </div>
+            <p class="section__note">
+              Полный перечень объектов доступен по запросу.
+            </p>
+          </div>
+          <div class="grid grid--projects">
+            <article class="project">
+              <div class="project__label">Квартира</div>
+              <h3 class="project__title">Сканди‑трешка на Ленина</h3>
+              <p class="project__meta">Пермь · 86 м² · 4 месяца</p>
+              <p class="project__text">
+                Полный демонтаж, новая планировка, тёплые полы, скрытые карнизы
+                и встроенные шкафы во всю высоту.
+              </p>
+            </article>
+            <article class="project">
+              <div class="project__label">Офис</div>
+              <h3 class="project__title">IT‑офис «open space»</h3>
+              <p class="project__meta">Пермь · 320 м² · 2,5 месяца</p>
+              <p class="project__text">
+                Перегородки из стекла, акустический потолок, разводка слаботочки
+                и аккуратные инженерные зоны.
+              </p>
+            </article>
+            <article class="project">
+              <div class="project__label">Коммерция</div>
+              <h3 class="project__title">Мини‑кофейня «to go»</h3>
+              <p class="project__meta">Пермь · 42 м² · 5 недель</p>
+              <p class="project__text">
+                Быстрая отделка в торговом центре: барная стойка, подсветка,
+                бренд‑зона и компактная моечная.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- APPROACH -->
+      <section id="approach" class="section section--dark animatable" data-animate="fade-up">
+        <div class="container grid grid--approach">
+          <div>
+            <h2 class="section__title section__title--on-dark">
+              Минимум пыли — максимум предсказуемости
+            </h2>
+            <p class="section__subtitle section__subtitle--on-dark">
+              Вы приезжаете принимать готовый результат, а не контролировать
+              стройку каждый день.
+            </p>
+          </div>
+          <div class="approach-list">
+            <div class="approach-item">
+              <span class="approach-item__label">01</span>
+              <div>
+                <h3 class="approach-item__title">Чёткая смета до старта</h3>
+                <p class="approach-item__text">
+                  Фиксируем состав работ и материалов в договоре, без скрытых
+                  доплат и неожиданных «ещё вот это».
+                </p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <span class="approach-item__label">02</span>
+              <div>
+                <h3 class="approach-item__title">Аккуратные бригады</h3>
+                <p class="approach-item__text">
+                  Закрываем полы, защищаем мебель и лифты, ежедневно убираем за
+                  собой на объекте и в подъезде.
+                </p>
+              </div>
+            </div>
+            <div class="approach-item">
+              <span class="approach-item__label">03</span>
+              <div>
+                <h3 class="approach-item__title">Сроки, за которые отвечаем</h3>
+                <p class="approach-item__text">
+                  Чёткий график этапов, фото‑отчёты и штрафные санкции за
+                  просрочку в нашу сторону.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTS -->
+      <section id="contacts" class="section section--light animatable" data-animate="fade-up">
+        <div class="container grid grid--contacts">
+          <div>
+            <h2 class="section__title">Обсудим ваш объект</h2>
+            <p class="section__subtitle">
+              Кратко опишите задачу — мы предложим формат сотрудничества и
+              ориентировочные сроки.
+            </p>
+            <div class="contacts__details">
+              <p><strong>ООО «Уралбизнес»</strong></p>
+              <p>г. Пермь, ул. Ленина, д. 9</p>
+              <p>ИНН 5902130455 · ОГРН 1025900529973</p>
+              <p>
+                E‑mail:
+                <a href="mailto:ybt9973@mail.ru">ybt9973@mail.ru</a>
+              </p>
+            </div>
+          </div>
+          <form class="form" autocomplete="off">
+            <div class="form__row">
+              <label class="form__field">
+                <span class="form__label">Имя</span>
+                <input type="text" name="name" placeholder="Как к вам обращаться" />
+              </label>
+              <label class="form__field">
+                <span class="form__label">Компания</span>
+                <input type="text" name="company" placeholder="Название компании" />
+              </label>
+            </div>
+            <label class="form__field">
+              <span class="form__label">Телефон или e‑mail</span>
+              <input
+                type="text"
+                name="contact"
+                placeholder="+7 (…) или имя@компания.ru"
+              />
+            </label>
+            <label class="form__field">
+              <span class="form__label">Кратко о проекте</span>
+              <textarea
+                name="message"
+                rows="3"
+                placeholder="Тип объекта, ориентировочная площадь, город"
+              ></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">
+              Отправить заявку
+            </button>
+            <p class="form__note">
+              Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span class="footer__copy">© Уралбизнес, 2026</span>
+        <span class="footer__note">Строительство современных объектов на Урале</span>
+      </div>
+    </footer>
+
+    <!-- Three.js from CDN -->
+    <script src="https://unpkg.com/three@0.161.0/build/three.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
+
